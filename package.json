@@ -1,6 +1,7 @@
 {
   "name": "intrastellar",
   "version": "1.0.0",
+  "license": "CC-BY-NC-4.0",
   "private": true,
   "type": "module",
   "description": "Single-solar-system orbital, sky, and worldbuilding simulator for sci-fi TTRPGs",

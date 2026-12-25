@@ -26,3 +26,7 @@ npm run cli -- sky aethelgard-thalassa --day 152.6 --lat 0 --lon 0
 npm run cli -- preset helios-crown
 npm run cli -- randomize --moons 22 --habitable 4 --planets 3
 ```
+
+## License
+This project is licensed under the **Creative Commons Attribution-NonCommercial 4.0 International (`CC-BY-NC-4.0`)** license. See [LICENSE](./LICENSE) for details.
+
